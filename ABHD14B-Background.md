@@ -1,6 +1,6 @@
 Human Alpha/Beta Hydrolase Domain-containing Protein 14B (ABHD14B, Uniprot [Q96IU4](https://www.uniprot.org/uniprotkb/Q96IU4/entry)) is an understudied lysine deacetylase, with restricted expression in metabolically rich tissues such as the kidney and liver. It is a part of the serine hydrolase superfamily and contains a canonical alpha/beta hydrolase domain-fold, making it a member of the mammalian ABHD family, as the name suggests. Deacetylation occurs using the consensus serine hydrolase mechanism, with Coenzyme A (CoA) taking the place of water to be the final recipient of the acetyl group. However, native substrates remain elusive. 
 
-DIAGRAM - CRUDE ACETYLTRANSFERASE SCHEME
+
 
 ## History of ABHD14B research
 
