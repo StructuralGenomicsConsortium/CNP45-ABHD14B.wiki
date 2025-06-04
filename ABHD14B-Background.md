@@ -1,6 +1,6 @@
 Human Alpha/Beta Hydrolase Domain-containing Protein 14B (ABHD14B, Uniprot [Q96IU4](https://www.uniprot.org/uniprotkb/Q96IU4/entry)) is an understudied lysine deacetylase, with restricted expression in metabolically rich tissues such as the kidney and liver. It is a part of the serine hydrolase superfamily and contains a canonical alpha/beta hydrolase domain-fold, making it a member of the mammalian ABHD family, as the name suggests. Deacetylation occurs using the consensus serine hydrolase mechanism, with Coenzyme A (CoA) taking the place of water to be the final recipient of the acetyl group. However, native substrates remain elusive. 
 
-![](https://github.com/StructuralGenomicsConsortium/CNP45-ABHD14B/blob/130c1fdb2a7fdf8b5cb5b35952588d31ab04993e/ABHD14B%20-%20Crude%20scheme.png)
+![](https://github.com/StructuralGenomicsConsortium/CNP45-ABHD14B/blob/1771f6003594e8d4bfd4bfee2cbd4f7d4b90a659/Wiki%20Pictures/ABHD14B%20-%20Crude%20scheme.png)
 
 ## History of ABHD14B research
 
@@ -8,7 +8,7 @@ Unlike many serine hydrolases which were characterised post-genomically, both AB
 
 Sequence analysis has shown ABHD14B to conserve the catalytic triad Ser-His-Asp, typical of its family, however, the active nucleophilic serine falls within a non-canonical SxSxS motif (compared to canonical motif GxSxG). Furthermore, a C-terminal HxxxD motif confers acetyltransferase activity and since then, ABHD14B has been annotated as a lysine deacetylase - expanding the known repatoire of serine hydrolases. This method of lysine deacetylation is the third to be discovered, behind the well-studied sirtuins and histone deacetylases. 
 
-![](https://github.com/StructuralGenomicsConsortium/CNP45-ABHD14B/blob/341515884fc10159bcf7b9c094ae64429b502ce8/ABHD14B%20-%20Domain%20schematic.png)
+https://github.com/StructuralGenomicsConsortium/CNP45-ABHD14B/blob/1771f6003594e8d4bfd4bfee2cbd4f7d4b90a659/Wiki%20Pictures/ABHD14B%20-%20Domain%20schematic.png
 
 Deacetylation functionality was discovered using another common colorimetric assay substrate, pNp acetate. ABHD14B showed preference for shorter chained acylated esters and activity increased 4.5 fold in the presence of excess CoA. No deacetylation of acetyl-CoA was observed, confirming that CoA was indeed final recipient of the acetyl group. Moreover, when pNp acetate was replaced with diacetylated histone H3, a 21-amino acid peptide containing two acetylated lysine residues, acetyl-CoA levels were 3.5 times greater. These results suggest a clear preference for acetylated lysine containing peptides over pNp acetate. Within the same study, cellular immunofluorescence assays in HEK293T cell lines showed that ABHD14B is present in both the nucleus and the cytosol. 
 
