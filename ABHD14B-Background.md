@@ -8,7 +8,7 @@ Unlike many serine hydrolases which were characterised post-genomically, both AB
 
 Sequence analysis has shown ABHD14B to conserve the catalytic triad Ser-His-Asp, typical of its family, however, the active nucleophilic serine falls within a non-canonical SxSxS motif (compared to canonical motif GxSxG). Furthermore, a C-terminal HxxxD motif confers acetyltransferase activity and since then, ABHD14B has been annotated as a lysine deacetylase - expanding the known repatoire of serine hydrolases. This method of lysine deacetylation is the third to be discovered, behind the well-studied sirtuins and histone deacetylases. 
 
-DIAGRAM - Domain schematic
+![](ABHD14B - Domain schematic.png)
 
 Deacetylation functionality was discovered using another common colorimetric assay substrate, pNp acetate. ABHD14B showed preference for shorter chained acylated esters and activity increased 4.5 fold in the presence of excess CoA. No deacetylation of acetyl-CoA was observed, confirming that CoA was indeed final recipient of the acetyl group. Moreover, when pNp acetate was replaced with diacetylated histone H3, a 21-amino acid peptide containing two acetylated lysine residues, acetyl-CoA levels were 3.5 times greater. These results suggest a clear preference for acetylated lysine containing peptides over pNp acetate. Within the same study, cellular immunofluorescence assays in HEK293T cell lines showed that ABHD14B is present in both the nucleus and the cytosol. 
 
