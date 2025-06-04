@@ -3,6 +3,12 @@ Human Alpha/Beta Hydrolase Domain-containing Protein 14B (ABHD14B, Uniprot [Q96I
 ![](https://github.com/StructuralGenomicsConsortium/CNP45-ABHD14B/blob/130c1fdb2a7fdf8b5cb5b35952588d31ab04993e/ABHD14B%20-%20Crude%20scheme.png)
 
 ## History of ABHD14B research
+* B. Padmanabhan _et al._, J. Biol. Chem., 2004, **279(10)**, 9615-24. [doi: 10.1074/jbc.M312165200](https://pubmed.ncbi.nlm.nih.gov/14672934/)
+* A. Rajendran _et al._, Biochemistry, 2020, **59(2)**, 183-196. [doi: 10.1021/acs.biochem.9b00703](https://pubs.acs.org/doi/10.1021/acs.biochem.9b00703)
+*  A. Rajendran _et al._, J. Biol. Chem., 2022, **298(7)**, 102128. [doi: 10.1016/j.jbc.2022.102128](https://www.sciencedirect.com/science/article/pii/S0021925822005695?via%3Dihub)
+* K. Vaidya _et al._, J. Biol. Chem., 2025, **93(1)**, 255-266. [doi: 10.1002/prot.26632](https://onlinelibrary.wiley.com/doi/10.1002/prot.26632)
+
+
 
 Unlike many serine hydrolases which were characterised post-genomically, both ABHD14A and ABHD14B enzymes were discovered via high-throughput screens looking to identify the protein-protein interactions of transcription factors. ABHD14B is therefore also known as CCG1-interacting protein B, due to its interaction with the histone acetyl-transferase domain of the transcription factor TFIID. The enzyme was shown to possess serine hydrolase activity to the common assay substrate, p-nitrophenyl butyrate (pNp butyrate) in a dose dependent manner. This interaction, along with the three-dimensional structure of ABHD14B were reported over two decades ago, however, physiological roles have yet to be reported.
 
@@ -14,10 +20,11 @@ Deacetylation functionality was discovered using another common colorimetric ass
 
 Despite these advances, no substrates for ABHD14B have been categorised _in vivo_, with subsequent deacetylation studies lacking sequence consensus in acetylated lysine containing peptide substrates. 
 
+**References:**
 
 
 
-
+## Importance of ABHD14B
 
 ABHD14B depleted HEK293T cells showed increased levels of protein lysine acetylation as well as decreased acetyl-CoA concentration, as expected. As a result of this, glucose metabolism was significantly dysregulated, with a 2-fold increase in lactate secreted by the cell line suggesting a shift away from glycolysis and the TCA cycle and an increased anabolic response.
 
