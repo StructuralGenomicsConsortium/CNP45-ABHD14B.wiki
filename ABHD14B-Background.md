@@ -24,6 +24,6 @@ Despite these advances, no substrates for ABHD14B have been categorised _in vivo
 
 ## Importance of ABHD14B
 
-ABHD14B depleted HEK293T cells showed increased levels of protein lysine acetylation as well as decreased acetyl-CoA concentration, as expected. As a result of this, glucose metabolism was significantly dysregulated, with a 2-fold increase in lactate secreted by the cell line suggesting a shift away from glycolysis and the TCA cycle and an increased anabolic response.
+ABHD14B depleted HEK293T cells showed increased levels of protein lysine acetylation as well as decreased acetyl-CoA concentration, as expected. In ABHD14B knockout mouse models, the levels of several intermediates in the citric acid cycle (TCA) decreased significantly along with upstream intermediates in the glycolytic pathway. Concurrently, expression of electron transport chain proteins and gluconeogenic proteins are down and upregulated, respectively as a result of ABHD14B depletion. As a result, glucose metabolism was significantly dysregulated, with a 2-fold increase in lactate secreted by the cell line suggesting a shift away from glycolysis and the TCA cycle and an increased anabolic response. 
 
-Overexpression of ABHD14B has been linked to the progression and proliferation of aggressive cancers in humans 
+Overexpression of ABHD14B has been observed in several cancers such as breast and parathyroid carcinoma and therefore could prove to be useful biomarkers for classification and diagnostics. 
